@@ -1,11 +1,21 @@
 # You a Player
 **Free audio player for your music files and YouTube, by SpotLight Software**
 
-> ⚠️ **Alpha version (v0.0.10)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
+> ⚠️ **Alpha version (v0.0.16)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
 
 ![You a Player](You-a-Player.png)
 
 You a Player is a portable Windows player where your own music files and YouTube links live in the same playlist. Main and Cue can use different outputs, so you can pre-listen to the next song in your headphones while the main song plays, like a DJ.
+
+---
+
+## What's new in v0.0.16
+- 5-star rating, play count and playlist sorting
+- Watched folder for playlists
+- New microphone system with the Mic rack (experimental)
+- Microphone fixes (Undo, ducking shown on the dB meter)
+
+See the [release notes](../../releases/latest) for details.
 
 ---
 
@@ -22,6 +32,10 @@ You a Player is a portable Windows player where your own music files and YouTube
 - **Playlists saved as .m3u8** – open them in VLC, Winamp or foobar2000 too
 - **Grouping** by folder, artist, album, year or genre
 - **Copy a playlist to a folder** – all its audio files in one place
+- **5-star rating** – rate songs in the playlist and Library; the rating is saved into the file when the song ends
+- **Play count** – shown next to the song duration
+- **Sorting** – by rating, name and more
+- **Watched folder** – right-click a playlist tab to keep one folder scanned; only new audio files are added
 
 ### Library
 - **Library button** – expand or collapse the right side
@@ -51,7 +65,7 @@ You a Player is a portable Windows player where your own music files and YouTube
 - Remembers the window size
 - Middle-click any control to reset it to its default value
 - Built-in update (About → Check for update)
-- **Settings DEV** – advanced options for testing, including a **microphone with effects** (EQ, compressor, reverb, delay, music ducking while you talk) – *experimental*
+- **Settings DEV** – advanced options for testing, including the rating and play count options and an **experimental microphone** with its own effects rack (Mic rack). With the experimental microphone off, the microphone is clean (only gain and Live/Mute) – *experimental*
 
 ---
 
