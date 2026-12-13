@@ -1,7 +1,7 @@
 # You a Player
 **Free audio player for your music files and YouTube, by SpotLight Software**
 
-> ⚠️ **Alpha version (v0.0.16)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
+> ⚠️ **Alpha version (v0.0.18)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
 
 ![You a Player](You-a-Player.png)
 
@@ -9,11 +9,11 @@ You a Player is a portable Windows player where your own music files and YouTube
 
 ---
 
-## What's new in v0.0.16
-- 5-star rating, play count and playlist sorting
-- Watched folder for playlists
-- New microphone system with the Mic rack (experimental)
-- Microphone fixes (Undo, ducking shown on the dB meter)
+## What's new in v0.0.18
+- **Mic rack presets** – current preset name, ‹ › to switch, Save and Save as…, Rename / Duplicate / Delete
+- **Window behaves like a normal Windows window** – minimize from the taskbar, Win+D / Win+M, restore to the same state
+- **Collapse to bar** – the bar stays where it is and opens only with the Expand button
+- The experimental microphone is always off when the program starts
 
 See the [release notes](../../releases/latest) for details.
 
@@ -34,7 +34,8 @@ See the [release notes](../../releases/latest) for details.
 - **Copy a playlist to a folder** – all its audio files in one place
 - **5-star rating** – rate songs in the playlist and Library; the rating is saved into the file when the song ends
 - **Play count** – shown next to the song duration
-- **Sorting** – by rating, name and more
+- **Sorting** – by rating, name, artist, duration, play count, BPM and more
+- **BPM** – detected for your music files and shown as whole numbers; search with `bpm`, `120bpm` or `bpm 120-128` (experimental, Settings DEV)
 - **Watched folder** – right-click a playlist tab to keep one folder scanned; only new audio files are added
 
 ### Library
@@ -63,9 +64,11 @@ See the [release notes](../../releases/latest) for details.
 - Custom colours and background pictures
 - System tray (middle-click the tray icon: Play / Pause)
 - Remembers the window size
+- **Listening history** – sortable list with search, automatic clean-up and PDF export (Settings → History)
+- **Collapse to bar** – the window shrinks to a thin bar and opens again with the Expand button
 - Middle-click any control to reset it to its default value
 - Built-in update (About → Check for update)
-- **Settings DEV** – advanced options for testing, including the rating and play count options and an **experimental microphone** with its own effects rack (Mic rack). With the experimental microphone off, the microphone is clean (only gain and Live/Mute) – *experimental*
+- **Settings DEV** – advanced options for testing, including the rating and play count options and an **experimental microphone** with its own effects rack (**Mic rack**: boxes like Gate, EQ, Compressor, Reverb, Delay, Limiter and Music duck connected with wires, with presets, Import / Export and Undo / Redo). With the experimental microphone off, the microphone is clean (only gain and Live/Mute). The experimental microphone is always off when the program starts – *experimental*
 
 ---
 
