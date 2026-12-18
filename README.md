@@ -1,23 +1,19 @@
 # You a Player
 **Free audio player for your music files and YouTube, by SpotLight Software**
 
-> ⚠️ **Alpha version (v0.0.18)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
-
-![You a Player](You-a-Player.png)
-
 You a Player is a portable Windows player where your own music files and YouTube links live in the same playlist. Main and Cue can use different outputs, so you can pre-listen to the next song in your headphones while the main song plays, like a DJ.
 
 ---
-
-## What's new in v0.0.18
-- **Mic rack presets** – current preset name, ‹ › to switch, Save and Save as…, Rename / Duplicate / Delete
-- **Window behaves like a normal Windows window** – minimize from the taskbar, Win+D / Win+M, restore to the same state
-- **Collapse to bar** – the bar stays where it is and opens only with the Expand button
-- The experimental microphone is always off when the program starts
+> ⚠️ **Alpha version (v0.0.19)** – early development. Features are still being added and changed, so expect bugs. Your feedback helps a lot!
 
 See the [release notes](../../releases/latest) for details.
 
 ---
+
+![You a Player](You-a-Player.png)
+
+
+
 
 ## Features
 
